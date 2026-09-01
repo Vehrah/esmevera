@@ -670,7 +670,7 @@ export default function Home() {
         <div className="order-1 md:order-2">
           <div className="overflow-hidden rounded-[1.5rem] bg-[#8A6047]">
            <img
-              src="/images/Library.png"
+              src="/images/librarymanagement.png"
               alt="Library Management System database"
               className="h-auto max-h-[520px] w-full object-contain transition duration-500 group-hover:scale-[1.02]"
             />
@@ -688,27 +688,22 @@ export default function Home() {
       {/* ================= FOOD CHAIN ================= */}
       <article className="project-card-delay-2 group grid gap-8 border-t border-white/15 pt-8 md:grid-cols-[1.2fr_0.8fr] md:gap-12">
 
-        {/* Temporary Image */}
         <div>
-          <div className="flex aspect-[16/10] items-center justify-center overflow-hidden rounded-[1.5rem] bg-[#C8B8A8] p-8 text-center text-[#4F4137] transition duration-500 group-hover:scale-[0.99]">
-            <div>
-              <p className="text-sm uppercase tracking-[0.2em]">
-                Food Chain System
-              </p>
-
-              <p className="mt-3 text-xs opacity-60">
-                Project image coming soon
-              </p>
-            </div>
-            
-          </div>
-           <a
-              href="/projects/food-chain"
-              className="mt-4 inline-flex text-sm font-medium text-[#F5F0E8] transition hover:text-[#B98A6A]"
-            >
-              Ask Me About It →
-            </a>
+  <div className="overflow-hidden rounded-[1.5rem] bg-[#D8C6B7]">
+          <img
+            src="/images/foodchain.png"
+            alt="Food Chain Supply Management System dashboard"
+            className="h-auto max-h-[520px] w-full object-contain transition duration-500 group-hover:scale-[1.02]"
+          />
         </div>
+
+        <a
+          href="/projects/food-chain-supply-management"
+          className="mt-4 inline-flex text-sm font-medium text-[#F5F0E8] transition hover:text-[#B98A6A]"
+        >
+          Ask Me About It →
+        </a>
+      </div>
 
         {/* Information */}
         <div className="flex flex-col justify-between">
@@ -867,18 +862,14 @@ export default function Home() {
           </a>
         </div>
 
-        {/* Temporary Image */}
+         {/* Image */}
         <div className="order-1 md:order-2">
-          <div className="flex aspect-[16/10] items-center justify-center overflow-hidden rounded-[1.5rem] bg-[#8A6047] p-8 text-center text-white transition duration-500 group-hover:scale-[0.99]">
-            <div>
-              <p className="text-sm uppercase tracking-[0.2em]">
-                Digital Zion
-              </p>
-
-              <p className="mt-3 text-xs opacity-60">
-                Project image coming soon
-              </p>
-            </div>
+          <div className="overflow-hidden rounded-[1.5rem] bg-[#8A6047]">
+           <img
+              src="/images/social-media.png"
+              alt="Social media content for Digital Zion"
+              className="h-auto max-h-[520px] w-full object-contain transition duration-500 group-hover:scale-[1.02]"
+            />
           </div>
         </div>
       </article>
@@ -887,20 +878,16 @@ export default function Home() {
       {/* ================= PN AFRICA ================= */}
       <article className="project-card-delay-5 group grid gap-8 border-t border-white/15 pt-8 md:grid-cols-[1.2fr_0.8fr] md:gap-12">
 
-        {/* Temporary Image */}
-        <div>
-          <div className="flex aspect-[16/10] items-center justify-center overflow-hidden rounded-[1.5rem] bg-[#C8B8A8] p-8 text-center text-[#4F4137] transition duration-500 group-hover:scale-[0.99]">
-            <div>
-              <p className="text-sm uppercase tracking-[0.2em]">
-                PN Africa
-              </p>
-
-              <p className="mt-3 text-xs opacity-60">
-                Mentorship screenshot coming soon
-              </p>
-            </div>
-          </div>
+        {/* Image + Case Study Link */}
+<div>
+  <div className="overflow-hidden rounded-[1.5rem] bg-[#D8C6B7]">
+          <img
+            src="/images/mentorship.png"
+            alt="Mentorship session"
+            className="h-auto max-h-[520px] w-full object-contain transition duration-500 group-hover:scale-[1.02]"
+          />
         </div>
+      </div>
 
         {/* Information */}
         <div className="flex flex-col justify-between">
