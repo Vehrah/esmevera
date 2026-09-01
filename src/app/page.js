@@ -547,7 +547,7 @@ export default function Home() {
 <div>
   <div className="overflow-hidden rounded-[1.5rem] bg-[#D8C6B7]">
           <img
-            src="/images/Esm-bank.png"
+            src="/images/esm-bank.png"
             alt="ESM Bank dashboard"
             className="h-auto max-h-[520px] w-full object-contain transition duration-500 group-hover:scale-[1.02]"
           />
@@ -755,22 +755,15 @@ export default function Home() {
 
       {/* ================= IMO DIGITAL CITY ================= */}
       <article className="project-card-delay-3 group grid gap-8 border-t border-white/15 pt-8 md:grid-cols-[1.2fr_0.8fr] md:gap-12">
-
-        {/* Temporary Image */}
         <div>
-          <div className="flex aspect-[16/10] items-center justify-center overflow-hidden rounded-[1.5rem] bg-[#D8C6B7] p-8 text-center text-[#6B5141] transition duration-500 group-hover:scale-[0.99]">
-            <div>
-              <p className="text-sm uppercase tracking-[0.2em]">
-                Imo Digital City
-              </p>
-
-              <p className="mt-3 text-xs opacity-60">
-                Project image coming soon
-              </p>
-            </div>
-          </div>
+  <div className="overflow-hidden rounded-[1.5rem]">
+          <img
+            src="/images/tech.png"
+            alt="tech for Imo Digital City"
+            className="h-auto max-h-[520px] w-full object-contain transition duration-500 group-hover:scale-[1.02]"
+          />
         </div>
-
+      </div>
         {/* Information */}
         <div className="flex flex-col justify-between">
           <div>
