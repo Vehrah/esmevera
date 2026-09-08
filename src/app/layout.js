@@ -12,6 +12,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
+  verification: {
+  google: "Z83mxgcd7wX9NsH-5bbM9DfZXhhS1barO6tsFGx2tvI",
+},
   title: "Esme Vera | Full-Stack Developer & Digital Communicator",
   description:
     "Portfolio of Esme Vera — a Business Management graduate and digital professional focused on full-stack web development, content creation, digital communication, research, and technology.",
