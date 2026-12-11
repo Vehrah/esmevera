@@ -1,5 +1,4 @@
 export default function ProjectCover({
-  number,
   title,
   subtitle,
   detail,
@@ -9,18 +8,13 @@ export default function ProjectCover({
     <div
       className={`project-cover project-cover-${theme}`}
       role="img"
-      aria-label={`${title}: ${subtitle}`}
+      aria-label={`${title}: ${subtitle}. ${detail}`}
     >
-      <p className="project-cover-kicker">Selected work / {number}</p>
       <div className="project-cover-heading">
-        <span className="project-cover-index">{number}</span>
         <h4>{title}</h4>
         <p>{subtitle}</p>
       </div>
-      <div className="project-cover-footer">
-        <span>{detail}</span>
-        <span>ESME VERA</span>
-      </div>
+      <p className="project-cover-detail">{detail}</p>
     </div>
   );
 }

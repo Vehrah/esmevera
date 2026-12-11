@@ -41,7 +41,7 @@ export default function Navbar() {
         </div>
 
         <a className="nav-contact" href="#contact">
-          Let’s talk <span aria-hidden="true">↗</span>
+          Let’s talk
         </a>
 
         <button

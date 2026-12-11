@@ -7,7 +7,7 @@ const projects = {
     title: "ESM Bank",
     category: "Full-Stack Web Application",
     description:
-      "A banking web application built to handle user accounts, authentication, account information, and banking-related functionality.",
+      "A full-stack banking app for accounts, authentication, and user management.",
 
     image: "/images/esm-bank.png",
 
@@ -26,52 +26,41 @@ const projects = {
     github: "https://github.com/Vehrah/esme-bank",
 
     overview: `
-      ESM Bank is a full-stack banking application that I built to
-      explore how a real-world financial application can connect a
-      frontend interface with a backend API and database.
+      A banking application connecting a user interface to a backend API
+      and MongoDB.
     `,
 
     contribution: `
-      I worked across both the frontend and backend of the application.
-      My work included building the user-facing banking interface,
-      connecting the frontend to backend services, working with
-      authentication, handling user data, and integrating the application
-      with MongoDB.
+      Built the interface, integrated backend services and authentication,
+      and worked with MongoDB.
     `,
 
     sections: [
       {
         title: "What I built",
         content: `
-          I built the application around a user account workflow where
-          users can access their account, authenticate themselves, and
-          view relevant banking information through the dashboard.
+          Users can sign in and view banking information in a dashboard.
         `,
       },
       {
         title: "Authentication & security",
         content: `
-          I implemented authentication using JWT and worked with protected
-          routes so that authenticated parts of the application are not
-          accessible to unauthenticated users.
+          JWT authentication and protected routes restrict access to
+          signed-in users.
         `,
       },
       {
         title: "Backend & database",
         content: `
-          The backend was built with Node.js and Express.js, with MongoDB
-          used for storing application data. I also worked with REST APIs
-          to connect the frontend and backend.
+          Node.js and Express.js power the API; MongoDB stores application
+          data.
         `,
       },
       {
         title: "What I learned",
         content: `
-          This project gave me practical experience working across the
-          full stack rather than treating frontend and backend development
-          as completely separate tasks. It also helped me understand the
-          importance of authentication, API integration, database design,
-          and debugging.
+          Gained practical experience with full-stack integration,
+          authentication, database design, and debugging.
         `,
       },
     ],
@@ -80,8 +69,7 @@ const projects = {
   "library-management": {
     title: "Library Management System",
     category: "Backend Application",
-    description:
-      "A backend-focused library management system for managing library records and operations.",
+    description: "A backend API for library records and operations.",
 
     image: "/images/librarymanagement.png",
 
@@ -95,47 +83,26 @@ const projects = {
 
     github: "https://github.com/Vehrah/LibraryManager",
 
-    overview: `
-      The Library Management System is a backend project designed to
-      manage library-related information through an API and database.
-    `,
+    overview: `An API and database for managing library information.`,
 
-    contribution: `
-      I worked on the backend of the application, focusing on the API
-      structure, server-side logic, and interaction with MongoDB.
-    `,
+    contribution: `Built API structure and server-side logic backed by MongoDB.`,
 
     sections: [
       {
         title: "What I built",
-        content: `
-          I developed backend functionality for managing library data
-          through API endpoints and structured the application so that
-          requests could be processed and stored in the database.
-        `,
+        content: `Created endpoints to process and store library data.`,
       },
       {
         title: "Database",
-        content: `
-          MongoDB was used as the database for storing and managing the
-          application's information. I worked with the database while
-          developing and testing the backend functionality.
-        `,
+        content: `Used MongoDB to store and manage library records.`,
       },
       {
         title: "API testing",
-        content: `
-          I used Postman to test API endpoints and verify that requests
-          and responses were working as expected.
-        `,
+        content: `Tested API requests and responses with Postman.`,
       },
       {
         title: "What I learned",
-        content: `
-          This project strengthened my understanding of backend architecture,
-          API development, database integration, and testing backend
-          functionality independently from the frontend.
-        `,
+        content: `Built experience in backend APIs, databases, and testing.`,
       },
     ],
   },
@@ -143,8 +110,7 @@ const projects = {
   "food-chain": {
     title: "Food Chain Supply Management System",
     category: "Collaborative Capstone Project",
-    description:
-      "A collaborative supply management system developed as a capstone project.",
+    description: "A team capstone for centralized supply management.",
 
     cover: {
       title: "Food Chain",
@@ -165,58 +131,33 @@ const projects = {
     github:
       "https://github.com/Sakawabillz/food-chain-supply-management-system",
 
-    overview: `
-      The Food Chain Supply Management System was developed as a
-      collaborative capstone project to address supply management
-      through a centralized digital system.
-    `,
+    overview: `A collaborative capstone project for centralized supply management.`,
 
     contribution: `
-      My contribution was focused on Authorization & User Management.
-      I worked on protecting routes, managing access permissions,
-      and implementing role-based authorization within the application.
+      Specialized in Authorization & User Management, protecting routes
+      and implementing role-based access.
     `,
 
     sections: [
       {
         title: "My role — Authorization & User Management",
-        content: `
-          I worked as the Authorization & User Management specialist
-          for the project. My responsibilities focused on ensuring that
-          users could only access resources and actions appropriate to
-          their roles.
-        `,
+        content: `Focused on access control and user administration.`,
       },
       {
         title: "Route protection",
-        content: `
-          I worked with authentication middleware to protect routes from
-          unauthenticated access. This helped ensure that protected
-          endpoints required the appropriate authentication credentials.
-        `,
+        content: `Added authentication middleware to protect restricted endpoints.`,
       },
       {
         title: "Role-based access",
-        content: `
-          I implemented role checking so that different users could have
-          different levels of access within the application. This included
-          working with the roles configuration and authorization middleware.
-        `,
+        content: `Implemented role checks for different resources and actions.`,
       },
       {
         title: "User management",
-        content: `
-          My work also covered user listing and updating functionality,
-          together with the user controller and routes responsible for
-          those operations.
-        `,
+        content: `Worked on user listing and update functionality.`,
       },
       {
         title: "Testing",
-        content: `
-          I used Postman to test protected endpoints and verify that
-          authentication and role restrictions behaved as expected.
-        `,
+        content: `Tested protected endpoints and role restrictions with Postman.`,
       },
     ],
   },
@@ -259,16 +200,16 @@ export default async function ProjectPage({ params }) {
             ← Back to projects
           </Link>
 
-          <div className="mt-14 max-w-4xl">
+          <div className="mt-10 max-w-4xl">
             <p className="text-sm font-medium uppercase tracking-[0.3em] text-[#8A6047]">
               {project.category}
             </p>
 
-            <h1 className="mt-5 text-5xl font-semibold leading-[0.95] tracking-tight md:text-8xl">
+            <h1 className="mt-5 text-[clamp(2rem,11vw,3rem)] font-semibold leading-[0.95] tracking-tight md:text-8xl">
               {project.title}
             </h1>
 
-            <p className="mt-8 max-w-2xl text-lg leading-8 text-[#5C554F] md:text-xl">
+            <p className="mt-6 max-w-2xl text-lg leading-8 text-[#5C554F] md:text-xl">
               {project.description}
             </p>
           </div>
@@ -281,7 +222,7 @@ export default async function ProjectPage({ params }) {
         <div className="mx-auto max-w-7xl overflow-hidden rounded-[2rem] bg-[#E8DDD0]">
           {project.cover ? (
             <div className="project-detail-cover">
-              <ProjectCover number="03" {...project.cover} />
+              <ProjectCover {...project.cover} />
             </div>
           ) : (
             <Image
@@ -297,8 +238,8 @@ export default async function ProjectPage({ params }) {
       </section>
 
       {/* Project Information */}
-      <section className="px-6 py-20 md:px-12 md:py-28">
-        <div className="mx-auto grid max-w-7xl gap-16 md:grid-cols-[0.3fr_0.7fr]">
+      <section className="px-6 py-16 md:px-12 md:py-20">
+        <div className="mx-auto grid max-w-7xl gap-10 md:grid-cols-[0.3fr_0.7fr]">
 
           {/* Sidebar */}
           <aside>
@@ -306,7 +247,7 @@ export default async function ProjectPage({ params }) {
               Technologies
             </p>
 
-            <div className="mt-6 flex flex-wrap gap-2">
+            <div className="mt-4 flex flex-wrap gap-2">
               {project.technologies.map((technology) => (
                 <span
                   key={technology}
@@ -317,7 +258,7 @@ export default async function ProjectPage({ params }) {
               ))}
             </div>
 
-            <div className="mt-10 flex flex-wrap gap-3">
+            <div className="mt-8 flex flex-wrap gap-3">
 
               {project.liveDemo && (
                 <a
@@ -326,7 +267,7 @@ export default async function ProjectPage({ params }) {
                   rel="noopener noreferrer"
                   className="rounded-full bg-[#171513] px-5 py-3 text-sm font-medium text-white transition hover:-translate-y-1"
                 >
-                  Live Demo ↗
+                  Live Demo
                 </a>
               )}
 
@@ -337,7 +278,7 @@ export default async function ProjectPage({ params }) {
                   rel="noopener noreferrer"
                   className="rounded-full border border-[#171513] px-5 py-3 text-sm font-medium transition hover:bg-[#171513] hover:text-white"
                 >
-                  GitHub ↗
+                  GitHub
                 </a>
               )}
 
@@ -352,32 +293,32 @@ export default async function ProjectPage({ params }) {
                 Overview
               </p>
 
-              <p className="mt-5 text-lg leading-8 text-[#5C554F]">
+              <p className="mt-4 text-base leading-7 text-[#5C554F] md:text-lg">
                 {project.overview}
               </p>
             </div>
 
-            <div className="mt-16 border-t border-[#171513]/10 pt-12">
+            <div className="mt-10 border-t border-[#171513]/10 pt-8">
               <p className="text-sm font-medium uppercase tracking-[0.25em] text-[#8A6047]">
                 My contribution
               </p>
 
-              <p className="mt-5 text-lg leading-8 text-[#5C554F]">
+              <p className="mt-4 text-base leading-7 text-[#5C554F] md:text-lg">
                 {project.contribution}
               </p>
             </div>
 
-            <div className="mt-16 space-y-14">
+            <div className="mt-10 space-y-10">
               {project.sections.map((section) => (
                 <div
                   key={section.title}
-                  className="border-t border-[#171513]/10 pt-8"
+                  className="pt-2"
                 >
                   <h2 className="text-2xl font-semibold md:text-3xl">
                     {section.title}
                   </h2>
 
-                  <p className="mt-5 text-base leading-8 text-[#5C554F] md:text-lg">
+                  <p className="mt-3 text-base leading-7 text-[#5C554F] md:text-lg">
                     {section.content}
                   </p>
                 </div>
@@ -392,21 +333,13 @@ export default async function ProjectPage({ params }) {
       <section className="bg-[#171513] px-6 py-20 text-[#F7F3ED] md:px-12 md:py-24">
         <div className="mx-auto flex max-w-7xl flex-col justify-between gap-8 md:flex-row md:items-center">
 
-          <div>
-            <p className="text-2xl font-semibold">
-              Want to see more?
-            </p>
-
-            <p className="mt-2 text-white/50">
-              Explore the rest of my work.
-            </p>
-          </div>
+          <p className="text-2xl font-semibold">More projects</p>
 
           <Link
             href="/#projects"
             className="w-fit rounded-full border border-white/20 px-6 py-3 text-sm transition hover:bg-white hover:text-[#171513]"
           >
-            View all projects →
+            View all projects
           </Link>
 
         </div>
