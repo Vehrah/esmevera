@@ -146,7 +146,7 @@ export default async function BlogArticle({ params }) {
               {article.category}
             </p>
 
-            <h1 className="mt-6 max-w-4xl text-5xl font-semibold leading-[0.95] tracking-tight md:text-7xl">
+            <h1 className="mt-6 max-w-4xl text-[clamp(2rem,11vw,3rem)] font-semibold leading-[0.95] tracking-tight md:text-7xl">
               {article.title}
             </h1>
 
@@ -178,21 +178,13 @@ export default async function BlogArticle({ params }) {
       <section className="bg-[#171513] px-6 py-16 text-[#F7F3ED] md:px-12">
         <div className="mx-auto flex max-w-5xl flex-col justify-between gap-6 md:flex-row md:items-center">
 
-          <div>
-            <p className="text-xl font-semibold">
-              Enjoyed the article?
-            </p>
-
-            <p className="mt-2 text-sm text-white/50">
-              Read more of my notes and experiences.
-            </p>
-          </div>
+          <p className="text-xl font-semibold">More writing</p>
 
           <Link
             href="/#blog"
             className="w-fit rounded-full border border-white/20 px-6 py-3 text-sm transition hover:bg-white hover:text-[#171513]"
           >
-            More articles →
+            More articles
           </Link>
 
         </div>

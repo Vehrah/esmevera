@@ -126,7 +126,6 @@ export default function ContactForm() {
 
       <button type="submit" disabled={loading}>
         {loading ? "Sending..." : "Send message"}
-        <span aria-hidden="true">↗</span>
       </button>
 
       {status && (
