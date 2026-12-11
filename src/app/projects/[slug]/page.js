@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import ProjectCover from "@/components/ProjectCover";
 
 const projects = {
   "esm-bank": {
@@ -82,7 +83,7 @@ const projects = {
     description:
       "A backend-focused library management system for managing library records and operations.",
 
-    image: "/images/library.png",
+    image: "/images/librarymanagement.png",
 
     technologies: [
       "Node.js",
@@ -145,7 +146,12 @@ const projects = {
     description:
       "A collaborative supply management system developed as a capstone project.",
 
-    image: "/images/food-chain.png",
+    cover: {
+      title: "Food Chain",
+      subtitle: "Supply Management System",
+      detail: "Authorization · User Management",
+      theme: "food-chain",
+    },
 
     technologies: [
       "Node.js",
@@ -270,16 +276,23 @@ export default async function ProjectPage({ params }) {
         </div>
       </section>
 
-      {/* Project Image */}
+      {/* Project visual */}
       <section className="px-6 md:px-12">
         <div className="mx-auto max-w-7xl overflow-hidden rounded-[2rem] bg-[#E8DDD0]">
-          <Image
-            src={project.image}
-            alt={project.title}
-            width={1400}
-            height={900}
-            className="h-auto w-full object-cover"
-          />
+          {project.cover ? (
+            <div className="project-detail-cover">
+              <ProjectCover number="03" {...project.cover} />
+            </div>
+          ) : (
+            <Image
+              src={project.image}
+              alt={project.title}
+              width={1400}
+              height={900}
+              priority
+              className="h-auto w-full object-cover"
+            />
+          )}
         </div>
       </section>
 

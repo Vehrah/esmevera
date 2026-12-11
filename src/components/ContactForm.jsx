@@ -61,7 +61,7 @@ export default function ContactForm() {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-6">
+    <form onSubmit={handleSubmit} className="contact-form">
       <div>
         <label
           htmlFor="name"
@@ -74,6 +74,7 @@ export default function ContactForm() {
           id="name"
           name="name"
           type="text"
+          autoComplete="name"
           value={form.name}
           onChange={handleChange}
           placeholder="Your name"
@@ -94,6 +95,7 @@ export default function ContactForm() {
           id="email"
           name="email"
           type="email"
+          autoComplete="email"
           value={form.email}
           onChange={handleChange}
           placeholder="you@example.com"
@@ -113,7 +115,7 @@ export default function ContactForm() {
         <textarea
           id="message"
           name="message"
-          rows="5"
+          rows={5}
           value={form.message}
           onChange={handleChange}
           placeholder="Tell me about your project..."
@@ -122,16 +124,13 @@ export default function ContactForm() {
         />
       </div>
 
-      <button
-        type="submit"
-        disabled={loading}
-        className="rounded-full bg-[#F5F0E8] px-8 py-3 text-sm font-medium text-[#171513] transition hover:-translate-y-1 disabled:cursor-not-allowed disabled:opacity-60"
-      >
-        {loading ? "Sending..." : "Send Message →"}
+      <button type="submit" disabled={loading}>
+        {loading ? "Sending..." : "Send message"}
+        <span aria-hidden="true">↗</span>
       </button>
 
       {status && (
-        <p className="text-sm text-[#F5F0E8]">
+        <p className="form-status" role="status" aria-live="polite">
           {status}
         </p>
       )}
