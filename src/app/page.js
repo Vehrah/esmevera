@@ -3,6 +3,7 @@ import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import ContactForm from "@/components/ContactForm";
 import ProjectCover from "@/components/ProjectCover";
+import FounderDojoGallery from "@/components/FounderDojoGallery";
 
 const services = [
   {
@@ -184,18 +185,6 @@ const projects = [
     contactLink: true,
     imageTone: "sand",
   },
-  {
-    category: "Professional Development & Technology",
-    title: "Founder Dojo Imo",
-    description:
-      "Participated in the Founder Dojo Imo Bootcamp, engaging in collaborative learning, professional development and practical technology-focused activities.",
-    image: "/images/experiences/founder-dojo-bootcamp.jpg",
-    imageAlt:
-      "Founder Dojo Imo Bootcamp instructor addressing participants in a classroom",
-    technologies: [],
-    contactLink: true,
-    imageTone: "clay",
-  },
 ];
 
 const experience = [
@@ -345,9 +334,10 @@ export default function Home() {
               <div className="hero-photo">
                 <Image
                   src="/images/esme-profile.jpg"
-                  alt="Esme Vera seated in a cream dress"
+                  alt="Esme Vera wearing glasses and a dark grey blazer with arms crossed in front of a sunlit wall"
                   fill
                   priority
+                  loading="eager"
                   sizes="(max-width: 760px) 80vw, (max-width: 1050px) 42vw, 520px"
                 />
               </div>
@@ -368,14 +358,29 @@ export default function Home() {
               </h2>
             </div>
             <div className="about-content">
-              <p className="about-lead">
-                I’m a Business Management graduate working across full-stack
-                development, digital communication, and content creation.
-              </p>
-              <p>
-                I build useful web applications and create digital content
-                with a practical business perspective.
-              </p>
+              <div className="about-bio-grid">
+                <div className="about-bio-text">
+                  <p className="about-lead">
+                    I’m a Business Management graduate working across full-stack
+                    development, digital communication, and content creation.
+                  </p>
+                  <p>
+                    I build useful web applications and create digital content
+                    with a practical business perspective.
+                  </p>
+                </div>
+                <figure className="about-photo-frame">
+                  <div className="about-photo">
+                    <Image
+                      src="/images/esme-profile1.jpg"
+                      alt="Esme Vera in a taupe blazer standing beside warm-lit wooden shelving"
+                      fill
+                      loading="lazy"
+                      sizes="(max-width: 760px) 78vw, (max-width: 1050px) 220px, 260px"
+                    />
+                  </div>
+                </figure>
+              </div>
               <div className="education-note">
                 <p className="eyebrow">Education</p>
                 <div>
@@ -521,6 +526,21 @@ export default function Home() {
           </div>
         </section>
 
+        <section id="founder-dojo" className="section section-founder-dojo">
+          <div className="page-container">
+            <SectionHeading
+              eyebrow="Bootcamp · 2026"
+              title={
+                <>
+                  Founder <em>Dojo Imo.</em>
+                </>
+              }
+              description="Participated in the Founder Dojo Imo Bootcamp, engaging in collaborative learning, mentorship, and practical technology-focused activities."
+            />
+            <FounderDojoGallery />
+          </div>
+        </section>
+
         <section id="experience" className="section section-experience">
           <div className="page-container">
             <SectionHeading
@@ -635,6 +655,38 @@ export default function Home() {
                   </figcaption>
                 </figure>
               ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="section section-closing-portrait" aria-label="Closing note">
+          <div className="page-container closing-portrait-layout">
+            <figure className="closing-portrait-frame">
+              <div className="closing-portrait-photo">
+                <Image
+                  src="/images/esme-profile2.jpg"
+                  alt="Black-and-white studio portrait of Esme Vera wearing glasses and a tailored blazer"
+                  fill
+                  loading="lazy"
+                  sizes="(max-width: 760px) 84vw, (max-width: 1050px) 38vw, 420px"
+                />
+              </div>
+            </figure>
+            <div className="closing-portrait-copy">
+              <p className="eyebrow">Collaboration</p>
+              <h2>
+                Built with care,
+                <br />
+                ready to <em>ship.</em>
+              </h2>
+              <p>
+                Whether you need a full-stack web application, cleaner digital
+                operations, or thoughtful content strategy, I’m open to new
+                teams and projects.
+              </p>
+              <a className="button button-dark" href="#contact">
+                Start a conversation
+              </a>
             </div>
           </div>
         </section>
